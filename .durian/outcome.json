@@ -1,0 +1,59 @@
+{
+  "status": "ready",
+  "summary": "Edited draft ready for review with parser-validated Mermaid SVG, four supplied screenshot derivatives embedded, all five capture derivatives privacy-verified, and 36 documented grammar corrections. Original/front matter/list order/signature preserved; no commits or pushes. Complete stored ledger: 4896700754 tokens. Tasks reconcile: 360 accepted + 58 cancelled + 18 other = 436; 21 project containers. Dedicated price-surface chart and schema-index capture were not supplied and are explicitly documented missing; finance screenshot is accurately labelled schema-only. Report: artifacts/agt_22e9b86b159d/report/results.json.",
+  "human_action": null,
+  "judge_responses": [
+    {
+      "objection": "Prior-run assets must not be restored; screenshots must derive from the five supplied captures.",
+      "action": "fixed",
+      "evidence": "redact_captures.py and redaction-manifest.json record source SHA-256, crop boxes, final dimensions and output hashes. No prior options-surfaces.png exists."
+    },
+    {
+      "objection": "Unlisted leaks require full-image inspection/OCR, not only mask checks.",
+      "action": "fixed",
+      "evidence": "Every final derivative manually reopened against its source; full-image Vision OCR saved beside the report. privacy-validation.json checks all images and uniform mask swatches. Original hashes/names have zero matches across the repository."
+    },
+    {
+      "objection": "Preserve the genuine original and escaped signature; compare prose against ORIGINAL.",
+      "action": "fixed",
+      "evidence": "Starting original/post both5890 bytes/seven requests; post_starting.markdown exclusive snapshot. Read-only ORIGINAL hash unchanged;36 before/after entries;27 list items; front matter and escaped signature pass."
+    },
+    {
+      "objection": "Accepted tasks must be distinguished from project containers; accepted/cancelled/total must reconcile.",
+      "action": "fixed",
+      "evidence": "Fresh complete cursor reads in tasks-raw.json/projects-raw.json; post gives accepted work and separate project containers with a disjoint-state equation."
+    },
+    {
+      "objection": "Use a complete spend ledger, verify earlier token figure, and do not infer dollar costs.",
+      "action": "fixed",
+      "evidence": "tokens-raw.json contains full unique-record numeric projection through null cursor; prior-token-crosscheck.json re-sums the earlier figure. No cache/turn/session totals or dollar estimates added."
+    },
+    {
+      "objection": "Reports must remain untracked and contain only redacted images.",
+      "action": "fixed",
+      "evidence": "Starting checkpoint still tracked stale reports; git rm --cached retained files while removing index entries, and local info/exclude prevents re-add. final-checks.json confirms report_untracked PASS."
+    },
+    {
+      "objection": "Missing captures must be disclosed without synthetic substitutes.",
+      "action": "fixed",
+      "evidence": "results.json lists both MANIFEST missing captures, and direct inspection finds finance Schema tabs. Post/caption explicitly says no priced-surface plot was captured."
+    }
+  ],
+  "tool_failures": [
+    {
+      "what": "Production Jekyll build",
+      "error": "bundle exec jekyll build exits1: required Bundler2.1.4 not installed.",
+      "meaning": "Production Jekyll build remains unverified; actual-layout Python Liquid preview, Sass compilation, image decoding and headless Chrome SVG/page checks passed."
+    },
+    {
+      "what": "Repository-wide whitespace check",
+      "error": "git diff --check reports three pre-existing trailing-whitespace lines in injected AGENTS.md.",
+      "meaning": "Instruction file left untouched; changed post/assets pass scoped git diff --check. This baseline issue is disclosed in the report."
+    },
+    {
+      "what": "Two requested capture surfaces",
+      "error": "Supplied MANIFEST records schema-index capture timeout and unavailable dedicated priced-surface chart; finance captures themselves show Schema tabs.",
+      "meaning": "Known missing capture coverage is reported explicitly; no prices or surface plot were fabricated."
+    }
+  ]
+}
