@@ -1,46 +1,53 @@
 ---
 published: true
 layout: post
-title:  "One optimistic view of the post-Anthropocene"
+title:  "The meta-harness manifesto"
 comments: true
 categories: [AI economy]
 ---
 
-I like the perspective put forth in [The Silent Consensus](https://openai.com/index/the-silent-consensus/). The TL;DR is: most people actually want AI to enable us to make and think new things, not doomerism. In related news, a Substack I enjoy, Matt Schlosberg, also did [a post today](https://substack.com/home/post/p-225680648), reflecting on the same problem of "human reasoning obsolescence". It's [relatively easy](https://www.ndtv.com/artificial-intelligence/all-humans-will-become-unemployable-anthropic-researchers-warning-12344104) these days to feel very anxious about the pace of change and the future. I wanted to write down an uncharacteristically optimistic chain of thought I had.
+There is a huge heterogeneity "AI leverage per person", which is somewhat to be expected. On the top end you have the Levant Alpolge's of the world and on the bottom, the 99% of people who find no occasion to use AI in their everyday lives. This is a little depressing, since Fable/Neon are basically like having Einstein at your disposal. In the middle you have vibecoders, who live out of harnesses and subscription plans. They are the median people getting something out of AI, and so they are probably the most important group to think about stewarding through this economic revolution. Like social media, these people do not have the time or desire to fret about the direction of society implied by their consumption of AI. They are mostly trying to survive and get things done. They will post on Twitter, or reddit asking about harnesses but their market discretion consists mostly of shifting between Antigravity, Claude, and Codex. Besides a very vocal minority most are not putting a lot of work into AI-soverignty. I don't think that's great. As George Hotz posts today and I agree, pluralism is probably the best path to AI safety (https://geohot.github.io/blog/jekyll/update/2026/11/29/dario-amodei.html). 
 
-**The gist of it is — a Gödelian critique of AGI post-anthropocene anxiety:**
+Agy, codex, and claude are all fine harnesses. I also quite like using Pi harness with deepseek (especially for quick and cheap things). The problem with simply switching between harnesses as vendors tempt you with discounts and better models is: 
+- Most of the benefits of AI for most people are related to integration with your life (being able to sieve emails, bank stuff, etc.), and these integrations don't move easily. 
+- You accumulate history in the harness that probably knows more about your life than you know, but you give it to a frontier lab and cannot then access it without staying in their walled garden. 
+- None of these harnesses have a swarming tool which does more than burn a lot of tokens. 
+- None of these harnesses (besides pi) have an inventive to facilitate your choices between them. 
+- None of these harnesses easily facilitate coherent agency spread between phones and various computers, unless you stay within the garden. 
+- When you change harnesses you have very little continuity, and you don't get good cross-agent alignment checks. 
+- At the end of the day, harnesses are about the same type of lock-in dynamics that lead to the american medical system, and many other sorts of disasters. 
 
-- Yes, frontier models with a strong verifier can find solutions to problems that would exhaust all human reason.
-- Yes, they often reason more accurately and faster than humans too.
-- Yes, this will displace human effort in many presently existing types of work.
-- Yes, opaque slop will be a problem.
-- Yes, robotics is next; physical moats will also fall away.
-- However, we live in a world which challenges the value of reason at every turn. This is the old physicist-turned-cabbie joke.
-- In exchange for displacement, what we might get is actually an opportunity to understand things better than we ever did before (yes, us — humans).
-- The most powerful and valuable outcomes of reasoning are probably those which, once obtained, are easy enough for even a meatbag human to understand.
+Many people are aware of this situation, and are working on solutions. Nous Harness, OMarchy, Herdr, etc. I like all these projects, but none of them quite fit my needs perfectly. I have made a personal solution for myself. It's named "Durian". I wanted to describe Durian's features so that it might inspire others. If there was broad interest, I would consider open sourcing, ofc. it can be replicated for a few hundred dollars in tokens. 
 
-Gödel showed that there are true statements our system of mathematical logic (which AI cannot transcend either) cannot prove are true.
+Desiderata for Durian Meta-Harness: 
+- Obviously self-sovereignty. If all external LLMs disappear, it's still usable. 
+- Orchestrated by a self-hosted LLM (Presently DeepSeek) I genuinely own. 
+- Assumes pi/codex/claude/agy are great harnesses, and we don't wanna re-invent them we just want to put them in an environment we control, log etc. 
+- transparent meshing between machines (via Tailscale)
+- can answer any question about my life, if I ask. 
+- A TUI that hosts and automatically logs and encapsulates other harnesses. (support for claude, agy, pi, codex)
+- OpenBAO for holding secrets so they never go into LLMs. 
+- An internal database for all the metadata of modern agentic workflows, which is portable, backed up, and fits into child harnesses with skills. 
+- A growing heirarchical wiki. 
+- Frameworks for serving basic http UI's when those are needed, but letting projects skip the setup of those UIs. 
+- The usual channels, and integrations with the stuff I run my life out of. 
+- Oversight of mesh computer disk/cpu/memory usage. 
+- Authenticated users appropriately tied to the secrets and tools which allow the human to gate the use of secrets. 
+- Support for two ways of getting things done: 
+    - usual harness sessions (but living in Durian as "interactive projects") the harnesses automatically get injected skills allowing them to use some meta-harness features. 
+    - "tasks" including a verifier spec, that can be queued and meshed out. 
+- An "overlay" concept where the basic meta harness gains functionality for particular purposes I've built out 3: 
+    - durian_finance: Which runs a bunch of quant strategies from my past lives, watches our accounts, alerts me of big moves because I'm doing other things. 
+    - durian_lab: Which basically provides a weights-and-biases like functionality, but meshed across my local compute, modal, and colab. 
+    - durian_lawoffice: an extension which runs a small law firm. 
 
-The average person interacts with about 1000 systems a day that they don't understand, and whose makers didn't understand either, but found empirically. Drugs are a great example (Metformin: how does that work?). AI itself is another. It has been developed almost entirely empirically, rather than through theoretical insight. Even something as simple as the bicycle was not really designed with reason, and was the topic of [academic study recently](https://www.cbc.ca/news/science/science-of-cycling-still-mysterious-1.3699012).
+I've built all that out. Here's what it looks like: 
 
-What AI allows is a very rapid reduction of a mechanism into de-jargonized, easily understood reasoning, if you use it right. Many critical features of our world, and recent discoveries, when explained well, are simple. This is the basis of the famous standard of elegance in physics. There will definitely be cases like the Navier–Stokes proof dump, where AI (with strong verifiers) makes an inscrutable web of logic. However, we already know that many essential features of our physical world, in which work is done, are beyond logic. The deeper the chain of reasoning, the geometrically less likely it is that the reasoning is productive in our chaotic reality, a reality in which the uncertainty principle cannot be violated.
+# HERE INSERT Screenshots of the TUI and webapp with any personal information fuzzed out. 
+# Views of priced options surfaces would be nice. 
+# addresses and machine names are fine. 
+# the qm research can be shared as examples, anything just related to harness dev or qm not the other stuff. 
 
-**I think it's possible that, actually, post-anthropocene humans understand more, and use reason more, than they did before.**
-
-Let's call it the "you learn more in the classroom with all the other smart kids" effect. The tricky thing is, this optimistic vision is only possible if people remain CURIOUS about their world. If they have a DESIRE to understand. I have built my entire career on computers, yet a year ago I could not design a circuit very well. Today I can do it effortlessly, with Claude's help — and yes, really understand it.
-
-As a young man I studied music theory, guitar, and bassoon. I could rattle off what an Ionian fifth was, and play written music, but I was never able to make two bars of song I didn't hate until the [FM-1](https://arstechnica.com/gadgets/2026/10/from-impulse-purchase-to-pocket-studio-the-m-vave-fm-1/).
-
-![The M-Vave FM-1 pocket synth](/assets/fm-1.webp)
-
-It's a vibecoded music tool that lets people understand groove-making better than I ever did before — and probably the first example of something I have held and loved that was made by AI.
-
-We already know, thanks to Gödel, that there are true statements no frontier model could prove were true. We know there are important physical phenomena, like the weather, which will defy deep understanding from models and humans alike — no matter what. We even know that the smartest humans, capable of the greatest feats of reason, can often do less with that reasoning than a plumber. A quippy version of this I've said before is: "Imagine Einstein were visiting this drug company; he couldn't help much."
-
-I think this is the productive version of the mathematician's angst over Lean-maxxed slop-proofs. In their guts, they know a proof that cannot be distilled into insights easier to understand than the chaos of the algorithm has much less value.
-
-Go out there and use AI to understand your world. Distill it into beautiful abstractions. You don't really have any other choice, and you will end up sitting next to a robot debating whether the [Lorenz attractor](https://en.wikipedia.org/wiki/Lorenz_system) goes left or right next time anyway.
-
-![The Lorenz attractor](/assets/lorenz-attractor.png)
+And that's how I do my work. 
 
 \- John
