@@ -1,0 +1,12 @@
+AGENTS.md:159: trailing whitespace.
++> 
+AGENTS.md:161: trailing whitespace.
++> 
+AGENTS.md:163: trailing whitespace.
++> 
+DURIAN.md:10: trailing whitespace.
++> 
+DURIAN.md:12: trailing whitespace.
++> 
+DURIAN.md:14: trailing whitespace.
++> 

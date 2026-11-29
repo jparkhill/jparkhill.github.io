@@ -1,0 +1,117 @@
+{
+  "metric": "Projects completed",
+  "value": 0,
+  "unit": "projects",
+  "definition": "Registered projects with accepted phase or explicit accepted/completed/done status; archived alone does not mean completed.",
+  "complete": true,
+  "endpoint": "GET /projects",
+  "raw_project_states": [
+    {
+      "id": "proj_d38a987ea609",
+      "phase": "iterating",
+      "status": "active"
+    },
+    {
+      "id": "proj_9f11fb5679f0",
+      "phase": "intake",
+      "status": "active"
+    },
+    {
+      "id": "proj_69f67403de61",
+      "phase": "intake",
+      "status": "active"
+    },
+    {
+      "id": "proj_1078756bd184",
+      "phase": "intake",
+      "status": "active"
+    },
+    {
+      "id": "proj_95f71475de13",
+      "phase": "intake",
+      "status": "active"
+    },
+    {
+      "id": "proj_4d317bf0c9d4",
+      "phase": "iterating",
+      "status": "active"
+    },
+    {
+      "id": "proj_c5669ddaa034",
+      "phase": "intake",
+      "status": "active"
+    },
+    {
+      "id": "proj_475b7c7e877f",
+      "phase": "archived",
+      "status": "archived"
+    },
+    {
+      "id": "proj_661dc51780e3",
+      "phase": "archived",
+      "status": "archived"
+    },
+    {
+      "id": "proj_6870bbaa3fae",
+      "phase": "iterating",
+      "status": "active"
+    },
+    {
+      "id": "proj_0f01fae362c6",
+      "phase": "archived",
+      "status": "archived"
+    },
+    {
+      "id": "proj_82e0201a0210",
+      "phase": "archived",
+      "status": "archived"
+    },
+    {
+      "id": "proj_5079b5f10536",
+      "phase": "iterating",
+      "status": "active"
+    },
+    {
+      "id": "proj_013b3f99b33e",
+      "phase": "archived",
+      "status": "archived"
+    },
+    {
+      "id": "proj_a249a7f939aa",
+      "phase": "archived",
+      "status": "archived"
+    },
+    {
+      "id": "proj_baef1607b1ec",
+      "phase": "iterating",
+      "status": "active"
+    },
+    {
+      "id": "proj_24453975caf5",
+      "phase": "archived",
+      "status": "archived"
+    },
+    {
+      "id": "proj_cfb76d3d5fdf",
+      "phase": "iterating",
+      "status": "active"
+    },
+    {
+      "id": "proj_1c4fcfacd899",
+      "phase": "iterating",
+      "status": "active"
+    },
+    {
+      "id": "proj_e862227190d4",
+      "phase": "iterating",
+      "status": "active"
+    },
+    {
+      "id": "proj_fd7d709d2b94",
+      "phase": "iterating",
+      "status": "active"
+    }
+  ],
+  "source_rows": 21,
+  "as_of_utc": "2026-11-29T20:09:08.637838+00:00"
+}

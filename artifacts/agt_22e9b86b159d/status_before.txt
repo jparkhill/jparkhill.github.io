@@ -1,0 +1,9 @@
+ D .durian/outcome.json
+ M AGENTS.md
+ M DURIAN.md
+ M _posts/2026-11-29-Meta_harness.markdown
+?? .durian/skills/durian-developer/
+?? .durian/skills/harness-improvements/
+?? .durian/skills/mode-xfer-binder-narrative/
+?? .durian/skills/mode-xfer-complete-policy-report/
+?? artifacts/agt_22e9b86b159d/

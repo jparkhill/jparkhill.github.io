@@ -1,0 +1,43 @@
+{
+  "repository": "https://github.com/DigBioLab/de_novo_binder_scoring",
+  "revision": "3d4fc2710ae23e578190503164777240f99ce976",
+  "file": "analysis/data/prepared_training_dataset.csv",
+  "sha256": "21b42bac60283f86eaa05a616f95e8bd6eb1125296773fd0be4f89d26ef2fd71",
+  "n": 3760,
+  "hits": 436,
+  "failures": 3324,
+  "hit_fraction": 0.11595744680851064,
+  "wilson95_low": 0.106113251331312,
+  "wilson95_high": 0.12658556672547114,
+  "targets": 15,
+  "missing_by_metric": {
+    "af3_ipSAE_min": 0,
+    "af3_iptm_model_0": 0,
+    "af2_pae_interaction": 0,
+    "af2_plddt_binder": 0
+  },
+  "source_counts": {
+    "pMHC screening NY1": 41,
+    "pMHC screening NY2": 91,
+    "pMHC screening SILSY1": 96,
+    "Cao et al VirB8": 99,
+    "Cao et al FGFR2": 2123,
+    "IL7Ra Watson et al": 94,
+    "InsulinR Watson et al": 95,
+    "Cao et al EGFR": 132,
+    "Cao et al SARS_CoV2_RBD": 99,
+    "Pdl1 Watson et al": 95,
+    "Adaptyv binder comp round 2": 175,
+    "TrkA Watson et al": 95,
+    "Adaptyv binder comp round 1": 127,
+    "Cao et al TrkA": 33,
+    "Cao et al IL7Ra": 77,
+    "Bennet paper IL10Ra prospective": 22,
+    "Bennet paper LTK prospective": 33,
+    "Mdm2 Watson et al": 96,
+    "Cao et al Insulin receptor": 22,
+    "Vazquez-Torres et al": 49,
+    "Bennet paper IL2Ra prospective": 66
+  },
+  "interpretation": "Descriptive selected-cohort observations, not held-out calibration or probabilities for a new target. Source binder labels pool original assay definitions. Dataset has 3760 rows; paper title says 3766. Wilson intervals ignore target/sequence clustering."
+}
