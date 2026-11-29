@@ -1,4 +1,0 @@
-locator.evaluateAll: EncodingError: The source image cannot be decoded.
-    at /Users/johnparkhill/jparkhill.github.io/artifacts/agt_22e9b86b159d/report/verify-browser.cjs:3:430 {
-  log: []
-}

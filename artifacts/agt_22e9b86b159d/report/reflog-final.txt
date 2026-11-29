@@ -1,8 +1,0 @@
-1e40666 checkout: moving from master to blog-meta-harness
-1e40666 commit: Autosave 2026-11-29 13:42
-270ca37 commit: Autosave 2026-11-29 09:38
-8141086 commit: Autosave 2026-11-25 19:09
-fe6ca96 commit: Record Published Work verification report and source limitations
-b6211b3 commit: Add reconciled Published Work catalog and validated PDF archive
-6ea6074 commit: Add post: One optimistic view of the post-Anthropocene
-a88b91d commit: Autosave 2026-11-19 14:07
