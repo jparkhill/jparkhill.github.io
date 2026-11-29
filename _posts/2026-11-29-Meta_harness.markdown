@@ -93,19 +93,6 @@ The webapp is the browser front end to the same system. Its sidebar gets me to t
 
 ![Real task-report index cropped to mesh development and quantum-mechanics reports](/assets/meta-harness/durian-reports.png)
 
-*The report index, cropped to three mesh-development reports and one quantum-mechanics report. These are capture-time report counts, not the live task totals below.*
-
-The reports page puts the evidence next to the task. I can see what was accepted, whether verification was certified, and open the HTML report or notebook. The crop shows machine-mesh work and a quantum-mechanics calculation.
-![Real finance forecast schema showing net Greeks, coupling modes, and bid, ask, and midpoint field names](/assets/meta-harness/finance-forecast-schema.png)
-
-*The finance forecast schema from the live webapp. This capture shows field names and population metadata, not option-price rows or a plotted surface.*
-
-The finance overlay stores spread forecasts with net delta, gamma, and vega, coupling modes, and bid, ask, and midpoint fields for each leg. That's the schema shown here. The dedicated priced-surface chart wasn't captured, so there isn't a surface plot in this post.
-
-
-
-
-
 It's been like three weeks of Durian so far, and the thing is already perhaps the most useful thing I ever made, letting me do vastly more things by myself than would previously have been possible. And that's how I do my work. If people want me to open-source it, hit me up on Twitter or whatever.
 
 As of 2026-11-29 UTC:
@@ -115,10 +102,5 @@ As of 2026-11-29 UTC:
 | Total tokens burnt | 4,896,700,754 | `python3 artifacts/agt_22e9b86b159d/measure_usage.py tokens` |
 | Completed work: accepted tasks | 360 | `python3 artifacts/agt_22e9b86b159d/measure_usage.py tasks` |
 | Projects: containers for the work | 21 total; 14 active | `python3 artifacts/agt_22e9b86b159d/measure_usage.py projects` |
-
-The token count is the complete stored spend ledger: 9,466 unique records over 48 pages, from 2026-11-01 through 2026-11-29, read to the end. It sums input plus output tokens once per record; cached-token counters and overlapping turn or session totals are not added again. It is recorded usage, not an audit of unrecorded vendor activity. The orchestrator inference shown here is self-hosted through Modal.
-
-“Completed work” means accepted tasks, not project containers. The live task states reconcile: 360 accepted + 58 cancelled + 18 in other states = 436 total tasks.
-
 
 \- John
